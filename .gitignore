@@ -1,0 +1,28 @@
+# macOS / Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# User-specific Xcode state
+*.xcuserdata
+xcuserdata/
+project.xcworkspace/xcuserdata/
+project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# SwiftPM
+.swiftpm/
+.build/
+
+# Secrets / local env
+.env
+*.p12
+*.mobileprovision

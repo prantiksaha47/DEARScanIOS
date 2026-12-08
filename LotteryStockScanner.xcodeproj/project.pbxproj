@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000010000000000000001 /* LotteryStockScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000002 /* LotteryStockScannerApp.swift */; };
+		B10000020000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000040000000000000004 /* Assets.xcassets */; };
+		B10000030000000000000003 /* sample_purchase.csv in Resources */ = {isa = PBXBuildFile; fileRef = A10000050000000000000005 /* sample_purchase.csv */; };
+		B10000050000000000000005 /* LotteryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000070000000000000007 /* LotteryModels.swift */; };
+		B10000060000000000000006 /* PurchaseCSVParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000080000000000000008 /* PurchaseCSVParser.swift */; };
+		B10000070000000000000007 /* ValidationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000090000000000000009 /* ValidationEngine.swift */; };
+		B10000080000000000000008 /* GeminiVisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000A000000000000000A /* GeminiVisionService.swift */; };
+		B100000A000000000000000A /* ImageParserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000C000000000000000C /* ImageParserService.swift */; };
+		B100000B000000000000000B /* XLSXExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000D000000000000000D /* XLSXExporter.swift */; };
+		B100000C000000000000000C /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E000000000000000E /* AppStore.swift */; };
+		B100000D000000000000000D /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000F000000000000000F /* Components.swift */; };
+		B100000E000000000000000E /* ScanReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000100000000000000010 /* ScanReviewSheet.swift */; };
+		B100000F000000000000000F /* CodeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000110000000000000011 /* CodeDetailView.swift */; };
+		B10000100000000000000010 /* CodesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000120000000000000012 /* CodesListView.swift */; };
+		B10000110000000000000011 /* QuickScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000130000000000000013 /* QuickScanView.swift */; };
+		B10000120000000000000012 /* StockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000140000000000000014 /* StockView.swift */; };
+		B10000130000000000000013 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000150000000000000015 /* SettingsView.swift */; };
+		B10000140000000000000014 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000160000000000000016 /* ContentView.swift */; };
+		B10000150000000000000015 /* LotteryStockScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000180000000000000018 /* LotteryStockScannerTests.swift */; };
+		B10000160000000000000016 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000190000000000000019 /* libz.tbd */; };
+		B10000170000000000000017 /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001A000000000000001A /* SplashScreenView.swift */; };
+		B10000200000000000000020 /* TicketQRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000250000000000000025 /* TicketQRService.swift */; };
+		B10000210000000000000021 /* BackTicketVisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000260000000000000026 /* BackTicketVisionService.swift */; };
+		B10000220000000000000022 /* PurchasePDFParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000270000000000000027 /* PurchasePDFParser.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D10000020000000000000002;
+			remoteInfo = LotteryStockScanner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A10000010000000000000001 /* LotteryStockScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LotteryStockScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000020000000000000002 /* LotteryStockScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotteryStockScannerApp.swift; sourceTree = "<group>"; };
+		A10000030000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000040000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000050000000000000005 /* sample_purchase.csv */ = {isa = PBXFileReference; lastKnownFileType = "text.comma-separated-values"; path = sample_purchase.csv; sourceTree = "<group>"; };
+		A10000060000000000000006 /* sample_tickets.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = sample_tickets.jpg; sourceTree = "<group>"; };
+		A10000070000000000000007 /* LotteryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotteryModels.swift; sourceTree = "<group>"; };
+		A10000080000000000000008 /* PurchaseCSVParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseCSVParser.swift; sourceTree = "<group>"; };
+		A10000090000000000000009 /* ValidationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationEngine.swift; sourceTree = "<group>"; };
+		A100000A000000000000000A /* GeminiVisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiVisionService.swift; sourceTree = "<group>"; };
+		A100000C000000000000000C /* ImageParserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageParserService.swift; sourceTree = "<group>"; };
+		A100000D000000000000000D /* XLSXExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XLSXExporter.swift; sourceTree = "<group>"; };
+		A100000E000000000000000E /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		A100000F000000000000000F /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A10000100000000000000010 /* ScanReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanReviewSheet.swift; sourceTree = "<group>"; };
+		A10000110000000000000011 /* CodeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeDetailView.swift; sourceTree = "<group>"; };
+		A10000120000000000000012 /* CodesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodesListView.swift; sourceTree = "<group>"; };
+		A10000130000000000000013 /* QuickScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickScanView.swift; sourceTree = "<group>"; };
+		A10000140000000000000014 /* StockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockView.swift; sourceTree = "<group>"; };
+		A10000150000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000160000000000000016 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000170000000000000017 /* LotteryStockScannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LotteryStockScannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000180000000000000018 /* LotteryStockScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LotteryStockScannerTests.swift; sourceTree = "<group>"; };
+		A10000190000000000000019 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		A100001A000000000000001A /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreenView.swift; sourceTree = "<group>"; };
+		A10000250000000000000025 /* TicketQRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketQRService.swift; sourceTree = "<group>"; };
+		A10000260000000000000026 /* BackTicketVisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackTicketVisionService.swift; sourceTree = "<group>"; };
+		A10000270000000000000027 /* PurchasePDFParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchasePDFParser.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000040000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000160000000000000016 /* libz.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000140000000000000014 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C10000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				C10000020000000000000002 /* LotteryStockScanner */,
+				C10000080000000000000008 /* LotteryStockScannerTests */,
+				C10000090000000000000009 /* Frameworks */,
+				C10000030000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C10000020000000000000002 /* LotteryStockScanner */ = {
+			isa = PBXGroup;
+			children = (
+				A10000020000000000000002 /* LotteryStockScannerApp.swift */,
+				A10000030000000000000003 /* Info.plist */,
+				A10000040000000000000004 /* Assets.xcassets */,
+				C10000070000000000000007 /* Resources */,
+				C10000040000000000000004 /* Models */,
+				C10000050000000000000005 /* Services */,
+				C10000060000000000000006 /* Views */,
+			);
+			path = LotteryStockScanner;
+			sourceTree = "<group>";
+		};
+		C10000030000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000010000000000000001 /* LotteryStockScanner.app */,
+				A10000170000000000000017 /* LotteryStockScannerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C10000040000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000070000000000000007 /* LotteryModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C10000050000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000080000000000000008 /* PurchaseCSVParser.swift */,
+				A10000090000000000000009 /* ValidationEngine.swift */,
+				A100000A000000000000000A /* GeminiVisionService.swift */,
+				A100000C000000000000000C /* ImageParserService.swift */,
+				A100000D000000000000000D /* XLSXExporter.swift */,
+				A100000E000000000000000E /* AppStore.swift */,
+				A10000250000000000000025 /* TicketQRService.swift */,
+				A10000260000000000000026 /* BackTicketVisionService.swift */,
+				A10000270000000000000027 /* PurchasePDFParser.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C10000060000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A100000F000000000000000F /* Components.swift */,
+				A10000100000000000000010 /* ScanReviewSheet.swift */,
+				A10000110000000000000011 /* CodeDetailView.swift */,
+				A10000120000000000000012 /* CodesListView.swift */,
+				A10000130000000000000013 /* QuickScanView.swift */,
+				A10000140000000000000014 /* StockView.swift */,
+				A10000150000000000000015 /* SettingsView.swift */,
+				A10000160000000000000016 /* ContentView.swift */,
+				A100001A000000000000001A /* SplashScreenView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C10000070000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10000050000000000000005 /* sample_purchase.csv */,
+				A10000060000000000000006 /* sample_tickets.jpg */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C10000080000000000000008 /* LotteryStockScannerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A10000180000000000000018 /* LotteryStockScannerTests.swift */,
+			);
+			path = LotteryStockScannerTests;
+			sourceTree = "<group>";
+		};
+		C10000090000000000000009 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000190000000000000019 /* libz.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000020000000000000002 /* LotteryStockScanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000040000000000000004 /* Build configuration list for PBXNativeTarget "LotteryStockScanner" */;
+			buildPhases = (
+				D10000030000000000000003 /* Sources */,
+				D10000040000000000000004 /* Frameworks */,
+				D10000050000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LotteryStockScanner;
+			productName = LotteryStockScanner;
+			productReference = A10000010000000000000001 /* LotteryStockScanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D10000120000000000000012 /* LotteryStockScannerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000070000000000000007 /* Build configuration list for PBXNativeTarget "LotteryStockScannerTests" */;
+			buildPhases = (
+				D10000130000000000000013 /* Sources */,
+				D10000140000000000000014 /* Frameworks */,
+				D10000150000000000000015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F10000020000000000000002 /* PBXTargetDependency */,
+			);
+			name = LotteryStockScannerTests;
+			productName = LotteryStockScannerTests;
+			productReference = A10000170000000000000017 /* LotteryStockScannerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D10000020000000000000002 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					D10000120000000000000012 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = D10000020000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = E10000010000000000000001 /* Build configuration list for PBXProject "LotteryStockScanner" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C10000010000000000000001;
+			productRefGroup = C10000030000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D10000020000000000000002 /* LotteryStockScanner */,
+				D10000120000000000000012 /* LotteryStockScannerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D10000050000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000020000000000000002 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000150000000000000015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000030000000000000003 /* sample_purchase.csv in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000030000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000010000000000000001 /* LotteryStockScannerApp.swift in Sources */,
+				B10000050000000000000005 /* LotteryModels.swift in Sources */,
+				B10000060000000000000006 /* PurchaseCSVParser.swift in Sources */,
+				B10000070000000000000007 /* ValidationEngine.swift in Sources */,
+				B10000080000000000000008 /* GeminiVisionService.swift in Sources */,
+				B100000A000000000000000A /* ImageParserService.swift in Sources */,
+				B100000B000000000000000B /* XLSXExporter.swift in Sources */,
+				B100000C000000000000000C /* AppStore.swift in Sources */,
+				B100000D000000000000000D /* Components.swift in Sources */,
+				B100000E000000000000000E /* ScanReviewSheet.swift in Sources */,
+				B100000F000000000000000F /* CodeDetailView.swift in Sources */,
+				B10000100000000000000010 /* CodesListView.swift in Sources */,
+				B10000110000000000000011 /* QuickScanView.swift in Sources */,
+				B10000120000000000000012 /* StockView.swift in Sources */,
+				B10000130000000000000013 /* SettingsView.swift in Sources */,
+				B10000140000000000000014 /* ContentView.swift in Sources */,
+				B10000170000000000000017 /* SplashScreenView.swift in Sources */,
+				B10000200000000000000020 /* TicketQRService.swift in Sources */,
+				B10000210000000000000021 /* BackTicketVisionService.swift in Sources */,
+				B10000220000000000000022 /* PurchasePDFParser.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000130000000000000013 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000150000000000000015 /* LotteryStockScannerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F10000020000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D10000020000000000000002 /* LotteryStockScanner */;
+			targetProxy = F10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E10000020000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E10000030000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E10000050000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26RU2436HT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LotteryStockScanner/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DEARScan;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manjuagency.lotterystockscanner;
+				PRODUCT_MODULE_NAME = LotteryStockScanner;
+				PRODUCT_NAME = LotteryStockScanner;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E10000060000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26RU2436HT;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LotteryStockScanner/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DEARScan;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manjuagency.lotterystockscanner;
+				PRODUCT_MODULE_NAME = LotteryStockScanner;
+				PRODUCT_NAME = LotteryStockScanner;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E10000080000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26RU2436HT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manjuagency.lotterystockscanner.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LotteryStockScanner.app/LotteryStockScanner";
+			};
+			name = Debug;
+		};
+		E10000090000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26RU2436HT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.manjuagency.lotterystockscanner.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LotteryStockScanner.app/LotteryStockScanner";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000010000000000000001 /* Build configuration list for PBXProject "LotteryStockScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000020000000000000002 /* Debug */,
+				E10000030000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000040000000000000004 /* Build configuration list for PBXNativeTarget "LotteryStockScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000050000000000000005 /* Debug */,
+				E10000060000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000070000000000000007 /* Build configuration list for PBXNativeTarget "LotteryStockScannerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000080000000000000008 /* Debug */,
+				E10000090000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000010000000000000001 /* Project object */;
+}
